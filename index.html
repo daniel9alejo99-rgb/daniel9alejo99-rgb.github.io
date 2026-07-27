@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>De paso Ámate - Zapatería en Garupá</title>
+    <!-- Cargamos Tailwind CSS para el diseño -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Cargamos Font Awesome para los iconos -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;500;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .accent-color { color: #d4a373; }
+        .bg-accent { background-color: #d4a373; }
+        
+        .hero-pattern {
+            background-color: #fefae0;
+            background-image: url("https://www.transparenttextures.com/patterns/pinstripe.png");
+        }
+        .smooth-scroll {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-white text-stone-800 smooth-scroll">
+
+    <!-- BARRA DE ANUNCIO -->
+    <div class="bg-stone-900 text-white py-2 px-4 text-center text-[10px] md:text-xs tracking-[0.2em] uppercase">
+        Vení a visitarnos al Barrio Fátima, Garupá <i class="fas fa-heart ml-2 text-red-400"></i>
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <nav class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-stone-100">
+        <div class="max-w-6xl mx-auto px-4 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-bold leading-none accent-color">De paso Ámate</span>
+                <span class="text-[10px] uppercase tracking-[0.3em] text-stone-400">Zapatería & Estilo</span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#inicio" class="hover:text-stone-500 transition">Inicio</a>
+                <a href="#nosotros" class="hover:text-stone-500 transition">Sobre Nosotros</a>
+                <a href="#contacto" class="hover:text-stone-500 transition">Contacto</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:03765197483" class="bg-stone-900 text-white px-5 py-2 rounded-full text-xs font-bold hover:bg-stone-700 transition flex items-center">
+                    <i class="fas fa-phone-alt mr-2"></i> LLAMAR AHORA
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECCIÓN HERO (INICIO) -->
+    <section id="inicio" class="hero-pattern py-12 md:py-24 px-4 border-b border-stone-100">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <div class="inline-block bg-white px-4 py-1 rounded-full border border-stone-200 text-xs font-bold text-stone-500 uppercase tracking-widest">
+                    <i class="fas fa-star text-yellow-500 mr-2"></i> 5.0 Calificación Google
+                </div>
+                <h1 class="text-5xl md:text-7xl text-stone-900 leading-tight">Tu paso, <br><span class="italic accent-color font-light text-4xl md:text-6xl text-stone-600">nuestra pasión.</span></h1>
+                <p class="text-lg text-stone-600 leading-relaxed max-w-md mx-auto md:mx-0">
+                    Descubrí una selección exclusiva de calzado diseñada para tu comodidad. Encontranos en el Barrio Fátima, listos para asesorarte con la calidez de siempre.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="https://wa.me/5493765197483" target="_blank" class="bg-green-600 text-white px-10 py-4 rounded-xl shadow-lg hover:bg-green-700 transition font-bold uppercase text-xs tracking-widest">
+                        <i class="fab fa-whatsapp mr-2 text-base"></i> Consultar por WhatsApp
+                    </a>
+                    <a href="#contacto" class="bg-stone-100 text-stone-600 px-10 py-4 rounded-xl hover:bg-stone-200 transition font-bold uppercase text-xs tracking-widest">
+                        Cómo Llegar
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&q=80&w=800" 
+                     alt="[Calzado elegante en exhibición]" 
+                     class="rounded-3xl shadow-2xl relative z-10 w-full object-cover h-[400px] md:h-[500px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SOBRE NOSOTROS -->
+    <section id="nosotros" class="py-20 bg-stone-50">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <i class="fas fa-quote-left text-accent text-4xl mb-6 opacity-30"></i>
+            <h2 class="text-3xl md:text-5xl font-bold mb-8 italic">"En De paso Ámate, creemos que cada cliente merece caminar con confianza."</h2>
+            <p class="text-stone-600 leading-relaxed text-lg mb-8 italic font-medium">
+                Somos una zapatería local en Garupá comprometida con la calidad y la atención humana. Nos especializamos en seleccionar el mejor calzado para que cada paso sea un placer.
+            </p>
+            <div class="flex justify-center items-center gap-4 text-stone-400 font-bold uppercase tracking-[0.3em] text-[10px]">
+                <span class="w-8 h-px bg-stone-300"></span>
+                FAMILIA DE PASO ÁMATE
+                <span class="w-8 h-px bg-stone-300"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN UBICACIÓN Y CONTACTO -->
+    <section id="contacto" class="py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4 italic accent-color">Visitanos en el local</h2>
+                    <p class="text-stone-500">Estamos en una ubicación estratégica del Barrio Fátima para tu mayor comodidad.</p>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-900 text-white w-12 h-12 rounded-xl flex items-center justify-center shrink-0 shadow-lg">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Dirección</h4>
+                            <p class="text-stone-500">Barrio Fatima, mz 51 casa 6, Garupá, Misiones</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-900 text-white w-12 h-12 rounded-xl flex items-center justify-center shrink-0 shadow-lg">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Teléfono</h4>
+                            <p class="text-stone-500">0376 519-7483</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-4">
+                        <div class="bg-stone-900 text-white w-12 h-12 rounded-xl flex items-center justify-center shrink-0 shadow-lg">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg">Horarios</h4>
+                            <p class="text-stone-500">Lunes a Sábado hasta las 20:00 hs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-6">
+                    <a href="https://wa.me/5493765197483" target="_blank" class="inline-flex items-center gap-4 bg-accent text-white px-8 py-4 rounded-2xl font-bold hover:shadow-2xl transition-all transform hover:-translate-y-1">
+                        <i class="fab fa-whatsapp text-xl"></i> CONSULTAR DISPONIBILIDAD
+                    </a>
+                </div>
+            </div>
+
+            <!-- MAPA DE GOOGLE -->
+            <div class="h-[450px] rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-stone-50">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3540.6974720915637!2d-55.8368943!3d-27.4475438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457be50d18084a7%3A0xc6822409744c6981!2sBarrio%20F%C3%A1tima%20Garup%C3%A1!5e0!3m2!1ses!2sar!4v1715635000000!5m2!1ses!2sar" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-stone-950 text-stone-400 py-16 border-t border-stone-800">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-4 accent-color italic">De paso Ámate</h3>
+            <div class="flex justify-center gap-8 mb-10 text-2xl">
+                <a href="https://www.instagram.com/de_paso_amate" target="_blank" class="hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/Depaso.Amate" target="_blank" class="hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://wa.me/5493765197483" target="_blank" class="hover:text-white transition"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p class="text-[10px] uppercase tracking-widest font-bold">© 2026 Garupá, Misiones, Argentina</p>
+        </div>
+    </footer>
+
+    <script>
+        // Función para el desplazamiento suave entre secciones
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const targetId = this.getAttribute('href');
+                if (targetId === '#' || targetId === '') return;
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    e.preventDefault();
+                    targetElement.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
+
